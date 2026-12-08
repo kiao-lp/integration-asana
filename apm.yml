@@ -1,0 +1,9 @@
+{
+  "name": "courtier-asana",
+  "version": "0.1.0",
+  "description": "Client du courtier HTTP pour asana",
+  "targets": [
+    "codex",
+    "claude"
+  ]
+}
