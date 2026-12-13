@@ -4,7 +4,7 @@ document:
   role: PRIMARY_SOURCE
 ---
 
-# courtier-asana
+# Asana · accès contrôlé
 
 Workspace/projet/GID de tâche. Prouver l’appartenance réelle via memberships.project.gid ou accorder le GID exact. Gérer les tâches multi-projets sans révéler les autres appartenances.
 

@@ -1,9 +1,9 @@
 ---
-name: courtier-asana
+name: managed-asana
 description: Utiliser asana via le socket M3 pour les opérations accordées au profil.
 ---
 
-# courtier-asana
+# Asana · accès contrôlé
 
 Depuis la racine de ce skill, appelle le client avec une opération et une ressource JSON.
 

@@ -1,7 +1,7 @@
 {
-  "name": "courtier-asana",
-  "version": "0.1.0",
-  "description": "Client du courtier HTTP pour asana",
+  "name": "managed-asana",
+  "version": "0.2.0",
+  "description": "Asana · accès contrôlé. Client du courtier HTTP pour asana.",
   "targets": [
     "codex",
     "claude"
