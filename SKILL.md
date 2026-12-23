@@ -22,5 +22,8 @@ curl --disable --fail-with-body --unix-socket "$KIAO_CHANNEL_SOCKET" \
 Les [exemples](examples/calls.json) donnent une enveloppe par opération. Utilise les
 valeurs accordées par le profil. Pour un artefact, le client vérifie le SHA-256
 puis remplace le fichier indiqué à `--output`. Un refus se lit sur stderr.
+Si Asana refuse le jeton, invite le propriétaire à vérifier la connexion nommée
+avec **Test connection** dans **Tools → Credential Store**. Le propriétaire saisit
+ou remplace le jeton dans le coffre.
 
 [Installation et recette](README.md)
